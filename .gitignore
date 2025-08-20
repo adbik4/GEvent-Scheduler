@@ -1,0 +1,7 @@
+src/__pycache__/*
+*.pyc
+
+hypebot_login.txt
+test.py
+credentials.json
+token.json

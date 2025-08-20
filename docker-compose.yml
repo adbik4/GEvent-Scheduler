@@ -1,0 +1,15 @@
+services:
+  flyby-scheduler:
+    build:
+      context: .
+    container_name: flyby-scheduler
+    restart: always
+    environment:
+      - TZ=Europe/Warsaw
+      - GOOGLE_TOKEN=/run/secrets/google_token
+    secrets:
+      - google_token
+
+secrets:
+  google_token:
+    file: token.json
